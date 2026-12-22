@@ -19,49 +19,30 @@
 
 <!-- ===================== ABOUT ME ===================== -->
 
-<div align="center">
-
 ## 👨‍💻 ABOUT ME
-
-</div>
-
-<div align="center">
 
 Hi! I'm **Rayyan Haroon**, an Electrical Engineering student at **UET Lahore**.
 
 I'm passionate about the intersection of **Electrical Engineering, Artificial Intelligence, and Computer Science**. I enjoy exploring how electrical systems, hardware, software, and intelligent algorithms can work together to solve real-world problems.
 
-⚡ Electrical Engineering & Power Systems
-
-🤖 Artificial Intelligence & Machine Learning
-
-💻 Programming & Computer Science
-
-🔌 Embedded Systems & Electronics
-
-🦾 Robotics & Intelligent Automation
-
-🧠 Deep Learning & Generative AI
+- ⚡ Electrical Engineering & Power Systems
+- 🤖 Artificial Intelligence & Machine Learning
+- 💻 Programming & Computer Science
+- 🔌 Embedded Systems & Electronics
+- 🦾 Robotics & Intelligent Automation
+- 🧠 Deep Learning & Generative AI
 
 **My vision:** To build intelligent technologies that connect the physical and digital worlds.
-
-</div>
 
 ---
 
 <!-- ===================== EDUCATION ===================== -->
 
-<div align="center">
-
 ## 🎓 EDUCATION
 
 **University of Engineering and Technology (UET), Lahore**
 
-Electrical Engineering
-
-2026 – 2030
-
-</div>
+Electrical Engineering '30
 
 ---
 
@@ -114,21 +95,19 @@ Electrical Engineering
 
 <!-- ===================== PROJECTS ===================== -->
 
-<div align="center">
-
 ## 🚀 FEATURED PROJECTS
 
-### ⚡ DC CIRCUIT SIMULATOR
+### ⚡ DC Circuit Simulator
 
 An interactive browser-based electrical engineering application for building and analyzing DC circuits using nodal analysis.
 
 **Project Highlights**
 
-- Interactive circuit construction.
-- Resistors, voltage sources, wires, switches, and ground.
-- Node voltage and branch current calculations.
-- Circuit validation and error detection.
-- Live electrical measurements.
+- 🔧 Interactive circuit construction.
+- ⚡ Resistors, voltage sources, wires, switches, and ground.
+- 📐 Node voltage and branch current calculations.
+- 🔍 Circuit validation and error detection.
+- 📊 Live electrical measurements.
 
 **Technologies:** HTML | CSS | JavaScript | Circuit Analysis
 
@@ -136,19 +115,17 @@ An interactive browser-based electrical engineering application for building and
 <img src="https://img.shields.io/badge/VIEW_PROJECT-DC_Circuit_Simulator-0B5CAD?style=for-the-badge&logo=github" alt="DC Circuit Simulator"/>
 </a>
 
-<br/>
-
 ### 🤖 ROBOCART — ROBOT NAVIGATION SIMULATOR
 
 A Python-based robot navigation simulation featuring grid movement, package delivery, battery management, and route finding.
 
 **Project Highlights**
 
-- Grid-based robot navigation.
-- Package pickup and delivery.
-- Battery consumption and charging.
-- Depth-first search for route finding.
-- Mission tracking and reporting.
+- 🧭 Grid-based robot navigation.
+- 📦 Package pickup and delivery.
+- 🔋 Battery consumption and charging.
+- 🔎 Depth-first search for route finding.
+- 📋 Mission tracking and reporting.
 
 **Technologies:** Python | Algorithms | Robotics Simulation
 
@@ -156,47 +133,31 @@ A Python-based robot navigation simulation featuring grid movement, package deli
 <img src="https://img.shields.io/badge/VIEW_PROJECT-RoboCart-008577?style=for-the-badge&logo=github" alt="RoboCart"/>
 </a>
 
-</div>
-
 ---
 
-<!-- ===================== CURRENTLY LEARNING ===================== -->
-
-<div align="center">
+<!-- ===================== CURRENTLY EXPLORING ===================== -->
 
 ## 📚 CURRENTLY EXPLORING
 
-⚡ Electrical Power Systems & Smart Grids
-
-🔋 Energy Management & Electrical Technologies
-
-🧠 Machine Learning & Deep Learning
-
-🔌 Embedded Programming & Microcontrollers
-
-🤖 AI-powered Robotics & Automation
-
-💻 Data Structures & Software Engineering
-
-🔗 AI Applications in Electrical Engineering
-
-</div>
+- ⚡ Electrical Power Systems & Smart Grids
+- 🔋 Energy Management & Electrical Technologies
+- 🧠 Machine Learning & Deep Learning
+- 🔌 Embedded Programming & Microcontrollers
+- 🤖 AI-powered Robotics & Automation
+- 💻 Data Structures & Software Engineering
+- 🔗 AI Applications in Electrical Engineering
 
 ---
 
 <!-- ===================== CERTIFICATIONS ===================== -->
 
-<div align="center">
-
 ## 📜 CERTIFICATIONS & LEARNING
 
-</div>
-
-- Deep Learning with GPUs
-- Fundamentals of Machine Learning and Artificial Intelligence
-- Introduction to Generative AI
-- Introduction to Large Language Models
-- Introduction to Robotics
+- 🎓 Deep Learning with GPUs
+- 🤖 Fundamentals of Machine Learning and Artificial Intelligence
+- ✨ Introduction to Generative AI
+- 🧠 Introduction to Large Language Models
+- 🦾 Introduction to Robotics
 
 ---
 
